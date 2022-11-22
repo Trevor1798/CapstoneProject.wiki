@@ -3,6 +3,9 @@
   * Users can sign up, log in, and log out.
   * Users can use a demo log in to try the site.
   * Users can't use certain features without logging in.
+
+# Core Features:
+
 ## Images:
 * READ: Users can view all images on the website.
 * CREATE: Authorized users can create images.
@@ -14,6 +17,8 @@
 * CREATE: Authorized users can create comments on image posts.
 * UPDATE: Authorized users can update their comments and comment details.
 * DELETE: Authorized users can delete their own comment.
+
+# Bonus Features:
 
 ## Tags:
 * READ: Users can view all tags on the website.
@@ -30,3 +35,8 @@
 ## Search:
 * READ: Users can view all items returned by search bar on the site.
 * CREATE: Authorized users can create search filtered through tags or image name.
+
+## AWS:
+* CREATE: When authorized users create an image, the image should be placed in an AWS bucket, to add additional security and safekeeping for user input.
+* UPDATE: When authorized users update an image, the image should be retrieved from AWS and updated.
+* DELETE: When authorized users delete an image, the image should be deleted from AWS.
