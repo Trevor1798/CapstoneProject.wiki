@@ -1,6 +1,6 @@
 ## User:
 
-### Sign Up
+### Sign Up:
  * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
    * When I'm on the /signup page:
       * I would like to be able to enter my email and password.
@@ -8,13 +8,13 @@
    * When I enter invalid data on the sign-up form:
       * I would like the website to inform me of the validations I failed to pass.
 
-### Log In
+### Log In:
 * After becoming an authorized user I want to be able to log in with my email and password, so I can access the full functionality of the application. If I enter invalid information I should see a validator giving notice of such.
 
-### Demo User
+### Demo User:
 * As an unregistered user, I want to be able to sign in as a test user to test the full functionality of the application.
 
-### Log Out
+### Log Out:
 * As an authorized user, I want to be able to end my session by clicking a logout button.
 
 
@@ -23,11 +23,11 @@
 * As an unregistered or registered user, I want to be able to view all see all the beautiful images on the site.
 * As an unregistered or registered user, I want to be able to view Image details/comments and tags after clicking on an image
 
-### Create Image
+### Create Image:
 * As an authorized user, I want to be able to fill out a form to create my own image. Also when I create an Image I would like to be 
 notified when I input invalid data.
 
-### Delete a product
+### Delete an Image:
 * As an authorized user, I want to be able to delete an image I previously created.
 
 ### Update an Image:
@@ -63,16 +63,16 @@ notified when I input invalid data.
 
 # Favorites:
 ### Read/View Favorites:
-*As an authorized user, I want to be able to store my favorite images into an easily accessible favorites page.
+* As an authorized user, I want to be able to store my favorite images into an easily accessible favorites page.
 
 ### Create Favorites:
-*As an authorized user, I want to be able to create different lists of favorites in my favorites page.
+* As an authorized user, I want to be able to create different lists of favorites in my favorites page.
 
 ### Update Favorites:
-*As an authorized user, I want to be able to update/edit my favorites list names/items in my lists.
+* As an authorized user, I want to be able to update/edit my favorites list names/items in my lists.
 
 ### Delete Favorites:
-*As an authorized user, I want to be able to delete favorited images from my lists, or delete my list entirely from my favorites page.
+* As an authorized user, I want to be able to delete favorited images from my lists, or delete my list entirely from my favorites page.
 
 
 # Search:
