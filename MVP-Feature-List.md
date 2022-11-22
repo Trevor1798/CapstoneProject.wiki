@@ -3,7 +3,6 @@
   * Users can sign up, log in, and log out.
   * Users can use a demo log in to try the site.
   * Users can't use certain features without logging in.
-
 ## Images:
 * READ: Users can view all images on the website.
 * CREATE: Authorized users can create images.
@@ -25,8 +24,8 @@
 # Favorites:
 * READ: Authorized Users can view all of their own favorited images/posts.
 * CREATE: Authorized users can create favorites.
-* UPDATE: Authorized users can update their favorites and lists that contain favorites
-* DELETE: Authorized users can delete their own favorites or lists 
+* UPDATE: Authorized users can update their favorites and lists that contain favorites.
+* DELETE: Authorized users can delete their own favorites or lists .
 
 # Search:
 * READ: Users can view all items returned by searchbar on the site.
