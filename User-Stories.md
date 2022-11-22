@@ -39,7 +39,7 @@ notified when I input invalid data.
 * As an authorized user, I want to be able to view all comments on an image.
 
 ### Create Comments:
-* As an authorized user, I want to be able to create my own image for everyone to see!.
+* As an authorized user, I want to be able to create my own comment for everyone to see!.
 
 ### Delete Comments:
 * As an authorized user, I want to be able to delete one of my comments on an image.
