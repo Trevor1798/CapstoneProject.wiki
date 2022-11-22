@@ -21,12 +21,12 @@
 * UPDATE: Authorized users can update their own tags.
 * DELETE: Authorized users can delete their own tags.
 
-# Favorites:
+## Favorites:
 * READ: Authorized Users can view all of their own favorited images/posts.
 * CREATE: Authorized users can create favorites.
 * UPDATE: Authorized users can update their favorites and lists that contain favorites.
 * DELETE: Authorized users can delete their own favorites or lists .
 
-# Search:
-* READ: Users can view all items returned by searchbar on the site.
+## Search:
+* READ: Users can view all items returned by search bar on the site.
 * CREATE: Authorized users can create search filtered through tags or image name.
