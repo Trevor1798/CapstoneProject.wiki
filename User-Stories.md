@@ -33,6 +33,8 @@ notified when I input invalid data.
 ### Update an Image:
 * As an authorized user, I want to be able to update an image I previously created. This could include a new image or details about the image.
 
+### AWS:
+* As an authorized user, I want my images to be protected by a service that is an official standard in the industry, by using AWS.
 
 # Comments :
 ### Read/View Comments:
